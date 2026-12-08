@@ -1,0 +1,11 @@
+{
+  "default": true,
+  // Badge rows and long prose lines are intentional.
+  "MD013": false,
+  // Only the HTML GitHub needs for the theme-aware header and small stack lines.
+  "MD033": { "allowed_elements": ["picture", "source", "img", "sub"] },
+  // The README opens with the header image, not a Markdown heading.
+  "MD041": false,
+  // Italic project tag lines are captions, not headings.
+  "MD036": false
+}
