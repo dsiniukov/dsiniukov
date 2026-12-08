@@ -80,7 +80,7 @@ I co-founded a startup and led its backend team, and I founded and built my own 
 
 ## Selected work
 
-### [Karaoke UA](https://karaoke-ua.com/en)
+### [karaoke-ua](https://karaoke-ua.com/en)
 
 *Live product · founder · source code is private*
 
