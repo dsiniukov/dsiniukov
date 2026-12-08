@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="110" height="28" viewBox="0 0 110 28" role="img" aria-label="AWS Lambda">
+<svg xmlns="http://www.w3.org/2000/svg" width="129" height="28" viewBox="0 0 129 28" role="img" aria-label="AWS Lambda">
   <title>AWS Lambda</title>
-  <rect x="0.5" y="0.5" width="109" height="27" rx="6" fill="#A85D00" stroke="#FFFFFF" stroke-opacity="0.12"/>
-  <text x="10" y="18.9" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" textLength="89.8" lengthAdjust="spacingAndGlyphs">AWS Lambda</text>
+  <rect x="0.5" y="0.5" width="128" height="27" rx="6" fill="#A85D00" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <g transform="translate(9 7) scale(0.5833)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h1.5a2 2 0 0 1 1.8 1.1L17 21h2"/><path d="M11.8 10.6 5 21"/></g>
+  <text x="29" y="18.9" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" textLength="89.8" lengthAdjust="spacingAndGlyphs">AWS Lambda</text>
 </svg>

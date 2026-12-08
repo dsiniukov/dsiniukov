@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="89" height="28" viewBox="0 0 89 28" role="img" aria-label="Serverless">
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="28" viewBox="0 0 108 28" role="img" aria-label="Serverless">
   <title>Serverless</title>
-  <rect x="0.5" y="0.5" width="88" height="27" rx="6" fill="#C2362F" stroke="#FFFFFF" stroke-opacity="0.12"/>
-  <text x="10" y="18.9" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" textLength="68.8" lengthAdjust="spacingAndGlyphs">Serverless</text>
+  <rect x="0.5" y="0.5" width="107" height="27" rx="6" fill="#C2362F" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <g transform="translate(9 7) scale(0.5833)" fill="#FFFFFF"><path d="M0 17.57h4.248l-1.316 3.974H0zm0-7.557h6.75l-1.316 3.974H0zm0-7.557h9.252L7.936 6.431H0zm13.44 0H24v3.975H12.123zM9.62 13.987l1.317-3.974H24v3.974zM8.436 17.57H24v3.975H7.119Z"/></g>
+  <text x="29" y="18.9" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" textLength="68.8" lengthAdjust="spacingAndGlyphs">Serverless</text>
 </svg>

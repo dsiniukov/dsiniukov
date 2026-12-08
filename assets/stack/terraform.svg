@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="84" height="28" viewBox="0 0 84 28" role="img" aria-label="Terraform">
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="28" viewBox="0 0 103 28" role="img" aria-label="Terraform">
   <title>Terraform</title>
-  <rect x="0.5" y="0.5" width="83" height="27" rx="6" fill="#844FBA" stroke="#FFFFFF" stroke-opacity="0.12"/>
-  <text x="10" y="18.9" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" textLength="63.9" lengthAdjust="spacingAndGlyphs">Terraform</text>
+  <rect x="0.5" y="0.5" width="102" height="27" rx="6" fill="#844FBA" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <g transform="translate(9 7) scale(0.5833)" fill="#FFFFFF"><path d="M1.44 0v7.575l6.561 3.79V3.787zm21.12 4.227l-6.561 3.791v7.574l6.56-3.787zM8.72 4.23v7.575l6.561 3.787V8.018zm0 8.405v7.575L15.28 24v-7.578z"/></g>
+  <text x="29" y="18.9" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" textLength="63.9" lengthAdjust="spacingAndGlyphs">Terraform</text>
 </svg>

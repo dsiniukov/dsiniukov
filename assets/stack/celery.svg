@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="62" height="28" viewBox="0 0 62 28" role="img" aria-label="Celery">
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="28" viewBox="0 0 81 28" role="img" aria-label="Celery">
   <title>Celery</title>
-  <rect x="0.5" y="0.5" width="61" height="27" rx="6" fill="#37814A" stroke="#FFFFFF" stroke-opacity="0.12"/>
-  <text x="10" y="18.9" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" textLength="42.1" lengthAdjust="spacingAndGlyphs">Celery</text>
+  <rect x="0.5" y="0.5" width="80" height="27" rx="6" fill="#37814A" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <g transform="translate(9 7) scale(0.5833)" fill="#FFFFFF"><path d="M2.303 0A2.298 2.298 0 0 0 0 2.303v19.394A2.298 2.298 0 0 0 2.303 24h19.394A2.298 2.298 0 0 0 24 21.697V2.303A2.298 2.298 0 0 0 21.697 0zm8.177 3.072c4.098 0 7.028 1.438 7.68 1.764l-1.194 2.55c-2.442-1.057-4.993-1.41-5.672-1.41-1.574 0-2.17.922-2.17 1.763v8.494c0 .869.596 1.791 2.17 1.791.679 0 3.23-.38 5.672-1.41l1.194 2.496c-.435.271-3.637 1.818-7.68 1.818-1.112 0-4.64-.244-4.64-4.64V7.713c0-4.397 3.528-4.64 4.64-4.64z"/></g>
+  <text x="29" y="18.9" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" textLength="42.1" lengthAdjust="spacingAndGlyphs">Celery</text>
 </svg>

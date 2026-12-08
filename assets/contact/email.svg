@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="86" height="34" viewBox="0 0 86 34" role="img" aria-label="Email">
-  <title>Email</title>
-  <rect x="0.5" y="0.5" width="85" height="33" rx="8" fill="#24292F" stroke="#FFFFFF" stroke-opacity="0.12"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="193" height="34" viewBox="0 0 193 34" role="img" aria-label="dmytro@siniukov.com">
+  <title>dmytro@siniukov.com</title>
+  <rect x="0.5" y="0.5" width="192" height="33" rx="8" fill="#24292F" stroke="#FFFFFF" stroke-opacity="0.12"/>
   <g transform="translate(12 9) scale(0.6667)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g>
-  <text x="36" y="21.9" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" textLength="36.4" lengthAdjust="spacingAndGlyphs">Email</text>
+  <text x="36" y="21.9" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" textLength="143.4" lengthAdjust="spacingAndGlyphs">dmytro@siniukov.com</text>
 </svg>
