@@ -2,5 +2,3 @@
 ^https://www\.linkedin\.com/
 # karaoke-ua.com sits behind Cloudflare bot protection and returns 403 to non-browser clients.
 ^https://karaoke-ua\.com/
-# Static shields.io badges always return 200 and can rate-limit CI, so checking them proves nothing.
-^https://img\.shields\.io/

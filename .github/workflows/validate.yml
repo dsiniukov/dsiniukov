@@ -51,6 +51,8 @@ jobs:
           persist-credentials: false
       - name: Check SVG files and local image references
         run: python3 .github/scripts/check_assets.py
+      - name: Check generated chips and buttons are up to date
+        run: python3 .github/scripts/build_badges.py --check
 
   links:
     name: Links

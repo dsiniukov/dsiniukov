@@ -5,7 +5,10 @@
 
 **Software architecture · Backend & distributed systems · Cloud · Applied AI**
 
-[siniukov.com](https://siniukov.com) · [LinkedIn](https://www.linkedin.com/in/dsiniukov/) · [dmytro@siniukov.com](mailto:dmytro@siniukov.com)
+[![GitHub](assets/contact/github.svg)](https://github.com/dsiniukov)
+[![LinkedIn](assets/contact/linkedin.svg)](https://www.linkedin.com/in/dsiniukov/)
+[![siniukov.com](assets/contact/website.svg)](https://siniukov.com)
+[![Email: dmytro@siniukov.com](assets/contact/email.svg)](mailto:dmytro@siniukov.com)
 
 ## About
 
@@ -26,49 +29,54 @@ I co-founded a startup and led its backend team, and I founded and built my own 
 ## Technology
 
 **Languages**\
-![Python](https://img.shields.io/badge/Python-2B3137?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-2B3137?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-2B3137?style=flat-square&logo=javascript&logoColor=white)
+![Python](assets/stack/python.svg)
+![TypeScript](assets/stack/typescript.svg)
+![SQL](assets/stack/sql.svg)
 
 **Backend**\
-![FastAPI](https://img.shields.io/badge/FastAPI-2B3137?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-2B3137?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-2B3137?style=flat-square&logo=flask&logoColor=white)
-![aiohttp](https://img.shields.io/badge/aiohttp-2B3137?style=flat-square&logo=aiohttp&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2B3137?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-2B3137?style=flat-square&logo=celery&logoColor=white)
+![FastAPI](assets/stack/fastapi.svg)
+![Django](assets/stack/django.svg)
+![Flask](assets/stack/flask.svg)
+![aiohttp](assets/stack/aiohttp.svg)
+![SQLAlchemy](assets/stack/sqlalchemy.svg)
+![Celery](assets/stack/celery.svg)
 
 **Frontend**\
-![React](https://img.shields.io/badge/React-2B3137?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-2B3137?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-2B3137?style=flat-square&logo=tailwindcss&logoColor=white)
+![React](assets/stack/react.svg)
+![Vite](assets/stack/vite.svg)
+![Tailwind CSS](assets/stack/tailwind-css.svg)
 
 **Data & messaging**\
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2B3137?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-2B3137?style=flat-square&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-2B3137?style=flat-square&logo=rabbitmq&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-2B3137?style=flat-square&logo=apachekafka&logoColor=white)
+![PostgreSQL](assets/stack/postgresql.svg)
+![Redis](assets/stack/redis.svg)
+![DynamoDB](assets/stack/dynamodb.svg)
+![RabbitMQ](assets/stack/rabbitmq.svg)
+![Apache Kafka](assets/stack/kafka.svg)
 
 **Cloud & infrastructure**\
-![AWS: Lambda, DynamoDB, S3, CloudFront, CDK](https://img.shields.io/badge/AWS-Lambda%20%C2%B7%20DynamoDB%20%C2%B7%20S3%20%C2%B7%20CloudFront%20%C2%B7%20CDK-2B3137?style=flat-square&labelColor=161B22)
-![Serverless Framework](https://img.shields.io/badge/Serverless-2B3137?style=flat-square&logo=serverless&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-2B3137?style=flat-square&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2B3137?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-2B3137?style=flat-square&logo=kubernetes&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-2B3137?style=flat-square&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-2B3137?style=flat-square&logo=cloudflare&logoColor=white)
+![AWS](assets/stack/aws.svg)
+![AWS Lambda](assets/stack/aws-lambda.svg)
+![Serverless Framework](assets/stack/serverless.svg)
+![Terraform](assets/stack/terraform.svg)
+![Docker](assets/stack/docker.svg)
+![Kubernetes](assets/stack/kubernetes.svg)
+![Nginx](assets/stack/nginx.svg)
+![Cloudflare](assets/stack/cloudflare.svg)
 
 **Data & AI**\
-![PyTorch](https://img.shields.io/badge/PyTorch-2B3137?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2B3137?style=flat-square&logo=tensorflow&logoColor=white)
-![Hugging Face Transformers](https://img.shields.io/badge/Hugging%20Face-2B3137?style=flat-square&logo=huggingface&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-2B3137?style=flat-square&logo=numpy&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-2B3137?style=flat-square&logo=apachespark&logoColor=white)
+![PyTorch](assets/stack/pytorch.svg)
+![TensorFlow](assets/stack/tensorflow.svg)
+![Hugging Face Transformers](assets/stack/hugging-face.svg)
+![NumPy](assets/stack/numpy.svg)
+![Apache Spark](assets/stack/spark.svg)
+![LLMs](assets/stack/llms.svg)
+![RAG](assets/stack/rag.svg)
+![NLP](assets/stack/nlp.svg)
 
 **Testing & delivery**\
-![Pytest](https://img.shields.io/badge/Pytest-2B3137?style=flat-square&logo=pytest&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-2B3137?style=flat-square&logo=cypress&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2B3137?style=flat-square&logo=githubactions&logoColor=white)
+![Pytest](assets/stack/pytest.svg)
+![Cypress](assets/stack/cypress.svg)
+![GitHub Actions](assets/stack/github-actions.svg)
 
 ## Selected work
 
@@ -149,4 +157,7 @@ Topics I keep coming back to, from my research and coursework at KTH onward:
 
 I'm glad to talk about system design, applied machine learning, technical collaboration or a product you're building.
 
-[siniukov.com](https://siniukov.com) · [LinkedIn](https://www.linkedin.com/in/dsiniukov/) · [dmytro@siniukov.com](mailto:dmytro@siniukov.com)
+[![GitHub](assets/contact/github.svg)](https://github.com/dsiniukov)
+[![LinkedIn](assets/contact/linkedin.svg)](https://www.linkedin.com/in/dsiniukov/)
+[![siniukov.com](assets/contact/website.svg)](https://siniukov.com)
+[![Email: dmytro@siniukov.com](assets/contact/email.svg)](mailto:dmytro@siniukov.com)
